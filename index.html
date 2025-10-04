@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jigsaw Puzzle Maker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jigsaw Puzzle Maker</h1>
+        <div class="controls">
+            <label class="file-label">
+                <input type="file" id="imageInput" accept="image/*" hidden>
+                <span id="uploadBtn" class="upload-btn">📷 Choose Image</span>
+            </label>
+            <span id="filename" class="filename">No image selected</span>
+            <select id="difficulty" class="difficulty-select">
+                <option value="5">5 Pieces</option>
+                <option value="20">20 Pieces</option>
+                <option value="40">40 Pieces</option>
+                <option value="80">80 Pieces</option>
+                <option value="100">100 Pieces</option>
+            </select>
+            <button id="startBtn" class="start-btn" disabled>Start Puzzle</button>
+        </div>
+        <div class="preview-area">
+            <img id="previewImg" class="preview-img" src="" alt="Preview" style="display:none;"/>
+        </div>
+        <div class="puzzle-area">
+            <div id="board" class="board"></div>
+            <div id="pieces" class="pieces"></div>
+        </div>
+        <div id="message" class="message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
